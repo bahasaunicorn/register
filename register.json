@@ -1,15 +1,4 @@
-{
-  "$schema": "./schema/register.schema.json",
-  "openrepos.io": {},
-  "openrepos.org": {
-    "kubecell": {
-      "repo": "https://github.com/taosher/KubeCell",
-      "target": "kubecell.pages.dev"
-    }
-  },
-  "openrepos.sh": {},
-  "repos.one": {},
-  "sourcepage.io": {},
-  "sourcepage.org": {},
-  "sourcepage.sh": {}
+"vue-lang": {
+  "repo": "https://github.com/bahasaunicorn/gokilll",
+  "target": "bahasaunicorn.github.io"
 }
